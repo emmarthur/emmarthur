@@ -54,7 +54,7 @@ I build reliable backend systems, data pipelines, and full-stack apps with a foc
 ### Connect
 
 - **Portfolio site:** [GitHub — my-website](https://github.com/emmarthur/my-website) *(add live URL when deployed)*
-- **LinkedIn:** *[add your LinkedIn URL]*
+- **LinkedIn:** [linkedin.com/in/emmanuel-a-47293419b](https://www.linkedin.com/in/emmanuel-a-47293419b)
 - **Email:** emmakarthur1800@gmail.com
 
 ---
