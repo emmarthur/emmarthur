@@ -21,7 +21,7 @@ I build reliable backend systems, data pipelines, and full-stack apps. Focus are
 |------|------------|
 | [**education**](https://github.com/emmarthur/education) | Coursework monorepo: `Courses/`, `Projects/`, `Practice/`, `Reference/` |
 | [**projects**](https://github.com/emmarthur/projects) | Active personal projects (`BusinessImpactSimulator`, `PeriodicTable`, …) |
-| [**MyWebsite**](https://github.com/emmarthur/my-website) | Portfolio site (Next.js) |
+| [**MyWebsite**](https://github.com/emmarthur/MyWebsite) | Portfolio site (Next.js) |
 | [**StainCheck**](https://github.com/emmarthur/StainCheck) | Surface stain detection app |
 
 Older single-purpose course repos were merged into **education**. Standalone apps live under **projects** or their own public repos.
