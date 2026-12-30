@@ -32,7 +32,7 @@ Older single-purpose course repos were merged into **education**. Standalone app
 
 | Project | Description |
 |--------|-------------|
-| [**my-website**](https://github.com/emmarthur/my-website) · [Live](https://my-website-phi-three-59.vercel.app) | Full-stack portfolio and digital diary: **Next.js 14**, TypeScript, Tailwind, i18n, REST APIs, AI image generation |
+| [**MyWebsite**](https://github.com/emmarthur/MyWebsite) · [Live](https://my-website-phi-three-59.vercel.app) | Full-stack portfolio and digital diary: **Next.js 14**, TypeScript, Tailwind, i18n, REST APIs, AI image generation |
 | [**StainCheck**](https://github.com/emmarthur/StainCheck) | Cross-platform surface stain detection and analysis |
 | [**BusinessImpactSimulator**](https://github.com/emmarthur/projects/tree/main/BusinessImpactSimulator) | AI tool to classify projects by industry and simulate business impact narratives |
 | [**Retail Impact Simulator**](https://github.com/emmarthur/education/tree/main/Courses/Cloud/Final/retail-impact-simulator) | Cloud course final: microservices on **GCP Cloud Run**, Docker, REST APIs, multi-agent orchestration |
@@ -66,7 +66,7 @@ Older single-purpose course repos were merged into **education**. Standalone app
 
 ### Connect
 
-- **Portfolio:** [Live site](https://my-website-phi-three-59.vercel.app) · [Source](https://github.com/emmarthur/my-website)
+- **Portfolio:** [Live site](https://my-website-phi-three-59.vercel.app) · [Source](https://github.com/emmarthur/MyWebsite)
 - **LinkedIn:** [linkedin.com/in/emmanuel-a-47293419b](https://www.linkedin.com/in/emmanuel-a-47293419b)
 - **Email:** emmakarthur1800@gmail.com
 
